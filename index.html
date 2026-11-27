@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Prompt Quality Checker</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>AI Prompt Quality Checker</h1>
+            <p>Evaluate your AI prompts and improve your prompt engineering skills.</p>
+        </header>
+
+        <main class="main-content">
+
+            <!-- Left Side: Prompt Input -->
+            <section class="card input-card">
+                <h2>Enter Your Prompt</h2>
+
+                <textarea
+                    id="promptInput"
+                    placeholder="Enter or paste your AI prompt here..."
+                ></textarea>
+
+                <p id="errorMessage" class="error"></p>
+
+                <div class="buttons">
+                    <button id="checkBtn">Check Prompt</button>
+                    <button id="sampleBtn">Load Sample Prompt</button>
+                    <button id="clearBtn">Clear</button>
+                </div>
+            </section>
+
+            <!-- Right Side: Analysis Results -->
+            <section class="card result-card">
+                <h2>Prompt Analysis Results</h2>
+
+                <div class="score-box">
+                    <h3>Your Score</h3>
+                    <div class="score">
+                        <span id="scoreValue">0</span>/100
+                    </div>
+
+                    <div class="progress-container">
+                        <div id="progressBar"></div>
+                    </div>
+
+                    <h3 id="rating">Not Checked</h3>
+                </div>
+
+                <h3>Component Analysis</h3>
+
+                <ul id="componentList">
+                    <li>Role <span>Not Checked</span></li>
+                    <li>Task <span>Not Checked</span></li>
+                    <li>Context <span>Not Checked</span></li>
+                    <li>Constraints <span>Not Checked</span></li>
+                    <li>Output Format <span>Not Checked</span></li>
+                </ul>
+
+                <div class="suggestion-box">
+                    <h3>Improvement Suggestions</h3>
+                    <div id="suggestions">
+                        <p>Check your prompt to see suggestions.</p>
+                    </div>
+                </div>
+
+            </section>
+
+        </main>
+
+        <footer>
+            <p>AI Prompt Quality Checker | Learn Better Prompt Engineering</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
